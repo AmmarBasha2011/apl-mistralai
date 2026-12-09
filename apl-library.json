@@ -1,18 +1,19 @@
 {
-  "name": "mistralai",
-  "version": "1.0.0",
-  "title": "مكتبة mistralai للغة APL",
-  "description": "نماذج Mistral. كلمات عربية للغة APL تلف حزمة mistralai.",
-  "entry": "mistralai_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mistralai"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mistralai"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mistralai"
+ "name": "mistralai",
+ "version": "1.0.0",
+ "title": "مكتبة mistralai للغة APL",
+ "description": "نماذج Mistral. كلمات عربية للغة APL تلف حزمة mistralai.",
+ "entry": "mistralai_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mistralai"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mistralai"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mistralai",
+ "package": "mistralai"
 }
